@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday My Cutie Jaan ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <audio id="birthdayMusic" loop>
+    <source src="birthday.mp3" type="audio/mpeg">
+  </audio>
+
+  <button id="musicButton" class="music-button" onclick="toggleMusic()">
+    🎵 Play Music
+  </button>
+
+  <!-- PASSWORD SCREEN -->
+  <section id="login" class="screen">
+    <div class="card">
+      <div class="emoji">🔐💗</div>
+      <h1>Hey My Cutie Jaan!</h1>
+      <p>Ek chhota sa surprise tumhare liye hai 🥺</p>
+      <h3>Meri jaan kitne birthday hoga?</h3>
+      <input id="passwordInput" type="password" placeholder="Enter your answer">
+      <button onclick="login()">Open My Surprise ❤️</button>
+      <p id="loginMessage" class="message"></p>
+    </div>
+  </section>
+
+  <!-- BALLOON AND COUNTDOWN SCREEN -->
+  <section id="countdown" class="screen hidden">
+    <div id="balloons"></div>
+    <div class="card">
+      <h1>Get Ready My Love! 🎈</h1>
+      <p>Your special moment is coming...</p>
+      <div id="countNumber">10</div>
+      <p>Sending lots of love! ❤️</p>
+    </div>
+  </section>
+
+  <!-- CAKE SCREEN -->
+  <section id="cakeScreen" class="screen hidden">
+    <div class="card cake-card">
+      <h1>Make a Wish! 🎂</h1>
+      <p>Now cut your birthday cake, my love!</p>
+      <div class="cake-area">
+        <div class="cake">
+          <div class="candle"><span class="flame">🔥</span></div>
+          <div class="icing"></div>
+          <div class="cake-top"></div>
+          <div class="cake-middle"></div>
+          <div class="cake-bottom"></div>
+        </div>
+        <div id="knife">🔪</div>
+      </div>
+      <h2 id="cakeText">Happy Birthday! ❤️</h2>
+      <button id="cutButton" onclick="cutCake()">Cut the Cake 🎂</button>
+      <button id="cakeNextButton" class="hidden" onclick="showBirthday()">Continue 💖</button>
+    </div>
+  </section>
+
+  <!-- BIRTHDAY POPUP -->
+  <section id="birthdayPopup" class="screen hidden">
+    <div class="card birthday-card">
+      <div class="sparkles">✨💖✨</div>
+      <h1 class="birthday-title">HAPPY BIRTHDAY</h1>
+      <h1 class="birthday-title">MY CUTIE JAAN! 🎉</h1>
+      <div class="photo-frame">
+        <img src="couple.jpg" alt="Our lovely photo"
+          onerror="this.style.display='none'; document.getElementById('photoFallback').style.display='block';">
+        <div id="photoFallback">❤️ Our Beautiful Memories ❤️</div>
+      </div>
+      <h2>Cut by mere bbu plus roshan 💗</h2>
+      <p>You are the most special person in my life!</p>
+      <p>May your every wish come true. I love you! 🥹</p>
+      <button onclick="showQuiz()">Start Funny Quiz 😂</button>
+    </div>
+  </section>
+
+  <!-- QUIZ SCREEN -->
+  <section id="quizScreen" class="screen hidden">
+    <div class="card">
+      <div class="emoji">😂💞</div>
+      <h1>Funny Love Quiz!</h1>
+      <p id="questionNumber"></p>
+      <h2 id="questionText"></h2>
+      <div id="answerButtons" class="answer-buttons"></div>
+      <p id="quizMessage" class="message"></p>
+      <button id="nextButton" class="hidden" onclick="nextQuestion()">Next ➜</button>
+    </div>
+  </section>
+
+  <!-- DO YOU LOVE ME SCREEN -->
+  <section id="loveScreen" class="screen hidden">
+    <div class="card love-card">
+      <div class="teddy">🧸</div>
+      <div class="love-photo">
+  <img src="couple.jpg" alt="Our Love Photo">
+</div>
+      <h1>Do You Love Me? ❤️</h1>
+      <h2>Mujhse pyaar karte ho? 🥺</h2>
+      <p>Think carefully my Cutie Jaan! 😘</p>
+      <div class="love-buttons">
+        <button class="yes-button" onclick="loveYes()">Haan, bohot saara! ❤️</button>
+        <button class="no-button" id="noButton"
+          onclick="moveNoButton()"
+          onmouseenter="moveNoButton()">Nahi, main pyaar nahi karti 😂</button>
+      </div>
+      <p id="loveMessage" class="message"></p>
+    </div>
+  </section>
+
+  <!-- FINAL LOVE SCREEN -->
+  <section id="finalLoveScreen" class="screen hidden">
+    <div class="card">
+      <div class="big-heart">💖</div>
+      <h1>YAYYYYY! 😍</h1>
+      <h2>I LOVE YOU TOO MY CUTIE JAAN!</h2>
+      <p>You are my happiness, my smile and my favourite person! 🥹❤️</p>
+      <h1>😘💋💕</h1>
+      <p>Forever and always! ❤️</p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
